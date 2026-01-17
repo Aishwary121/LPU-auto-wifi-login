@@ -1,0 +1,31 @@
+  {
+    "name": "LPU Auto Wifi Login",
+    "description": "This extension saves your wifi credentials and automatically submits them for you on the wifi login page.",
+    "homepage_url": "https://github.com/adarsh-chakraborty/LPU-Auto-Wifi-Login",
+    "version": "1.0.0",
+    "manifest_version": 3,
+    "action": {
+      "default_title": "Unofficial Auto Wifi Login Extension for LPU"
+    },
+    "content_scripts": [
+     
+      {
+        "run_at" : "document_start",
+        "js": ["content.js"],
+        "matches": [
+          "https://internet.lpu.in/24online/webpages/client.jsp*",
+          "https://ums.lpu.in/lpuums/empattend.aspx*"
+        ]
+      }
+    ],
+   
+    "permissions": [
+      "activeTab",
+      "storage"
+    ],
+    "host_permissions": [
+      "https://internet.lpu.in/24online/webpages/client.jsp*",
+      "https://ums.lpu.in/lpuums/empattend.aspx*"
+    ]
+  }
+  
